@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "64713185294",
+    "project_id": "lifekeys-app",
+    "storage_bucket": "lifekeys-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:64713185294:android:e95b680a38c0d45b2f445f",
+        "android_client_info": {
+          "package_name": "com.example.getfit_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuwQTRgReJySyilbkZYFEu7L90JI3Sl-A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

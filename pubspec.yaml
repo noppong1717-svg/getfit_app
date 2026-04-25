@@ -1,0 +1,78 @@
+name: lifekeys_app
+description: AI weight loss & nutrition coach app
+
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+    
+  # ✅ ตัวช่วยจัดการภาษา
+  flutter_localizations:
+    sdk: flutter
+
+  # ✅ เพิ่มตัวช่วยเรื่องฟอนต์ (Google Fonts)
+  google_fonts: ^6.2.1
+
+  provider: ^6.0.5
+  google_generative_ai: ^0.4.7
+  intl: ^0.20.2
+  
+  # ✅ ชุดเวอร์ชัน Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.0
+  image_picker: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # ✅ ตัวช่วยทำไอคอน
+  flutter_launcher_icons: ^0.13.1
+  # ✅ ตัวช่วยทำ Splash Screen
+  flutter_native_splash: ^2.3.10
+
+flutter:
+  uses-material-design: true
+
+  # ✅ การตั้งค่า Assets
+  assets:
+    - assets/logo.png
+    - assets/icon.png
+
+# ---------------------------------------------------------
+# ✅ การตั้งค่าไอคอน (App Icon)
+# ---------------------------------------------------------
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+  min_sdk_android: 21
+  
+  # 🔥🔥 สำหรับ Web (Netlify) 🔥🔥
+  web:
+    generate: true
+    image_path: "assets/icon.png"
+    background_color: "#ffffff"
+    theme_color: "#ffffff"
+
+# ---------------------------------------------------------
+# ✅ การตั้งค่าหน้าจอโหลด (Splash Screen)
+# ---------------------------------------------------------
+flutter_native_splash:
+  color: "#ffffff"
+  image: "assets/logo.png"
+  
+  android_12:
+    image: "assets/logo.png"
+    color: "#ffffff"
+  
+  ios: true
+  android: true
+  
+  # ✅✅✅ เพิ่มบรรทัดนี้เพื่อให้ Splash Screen ขึ้นบนเว็บด้วยครับ ✅✅✅
+  web: true
